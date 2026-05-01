@@ -1,0 +1,12 @@
+# Ignorar archivos generados por el contenedor de C++
+
+Docker/
+Makefiles/
+DockerT/bin/
+DockerT/obj/
+DockerT/output/*.txt
+DockerT/output/*.png
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
